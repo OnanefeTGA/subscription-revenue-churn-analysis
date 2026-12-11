@@ -43,7 +43,7 @@ Each issue was defined from the data, then the churn rate of customers who had i
 - **Growth & marketing:** shift acquisition spend towards more stable, less economically pressured regions such as Abuja and Enugu, to acquire customers who stay longer.
 - **Product & monetisation:** add in-app tutorials and a clear tier breakdown to fix how customers see the value of the Standard tier.
 
-The full write-up is in [Subscription_Report.docx](Subscription_Report.docx).
+The full write-up is in [Subscription Report.docx](Subscription%20Report.docx).
 
 ## Dashboards
 ### Revenue
@@ -64,8 +64,8 @@ The full write-up is in [Subscription_Report.docx](Subscription_Report.docx).
 |---|---|
 | [Subscription_cleaning.sql](Subscription_cleaning.sql) | Data cleaning script |
 | [Analysis.sql](Analysis.sql) | Revenue, segment, churn and hypothesis analysis |
-| [Customer_funnel.pbix](Customer_funnel.pbix) | Power BI report file |
-| [Subscription_Report.docx](Subscription_Report.docx) | Written report: situation, complication, resolution |
+| [Customer funnel.pbix](Customer%20funnel.pbix) | Power BI report file |
+| [Subscription Report.docx](Subscription%20Report.docx) | Written report: situation, complication, resolution |
 
 ## Tools
 MySQL · Power BI · Microsoft Word
